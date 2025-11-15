@@ -4,16 +4,17 @@
   "type": "module",
   "description": "",
   "main": "index.js",
-   "scripts": {
-    "dev": "nodemon api/index.js",
-    "start": "node api/index.js",
-    "build": "cd client && npm run build && cd .."
+  "scripts": {
+    "dev": "node init && nodemon api/index.js",
+    "start": "node init && node api/index.js",
+    "build": "node init && cd client && npm run build && cd .."
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
